@@ -10,15 +10,17 @@ Your proprietary work product is your proprietary intelligence.
 
 ## The builds
 
-Every build serves DeepSeek-V4.1-Flash-1017 on hardware you can own. Each card gives that build's own MEASURED
-tokens per second for decode, prefill and concurrent requests (at 128K tokens of context where the build
-publishes that row) and its KV cache; its repository gives the method, the conditions and the losses beside the wins.
+Every build serves DeepSeek-V4.1-Flash on hardware you can own: Volta 12X AmPLIfy runs the 1214 release, the
+others 1017. Each card gives that build's own MEASURED tokens per second for decode, prefill and concurrent
+requests (at 128K tokens of context where the build publishes that row) and its KV cache; its repository gives the
+method, the conditions and the losses beside the wins.
 
-### [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1017-NVFP4-12xV100-SXM2-PP3xTP4)
+### [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
-Every routed expert at NVIDIA's NVFP4 precision on twelve cards, three pipeline stages of four.
+DeepSeek-V4.1-Flash-1214 with every routed expert in NVFP4 on twelve cards, three pipeline stages of four,
+eight slots of 524K tokens.
 
-[![Volta 12X AmPLIfy: 12x V100-SXM2-32GB; at 128K context: decode 157 to 175 tok/s for one code request, cold read, across the two benches of 2026-11-19 (legal about 93, prose 80 to 86; a decode figure is the generated text's, about 10 % either way); prefill 4,670 tok/s on code, 4,518 at 256K, legal 4,538, prose 4,586; three code requests together 360 to 392 tok/s summed, 427 on one cached document; KV cache: 524K tokens of context per request, four slots; first token on a cached 128K document 0.4 s. MEASURED 2026-11-19](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1017-NVFP4-12xV100-SXM2-PP3xTP4)
+[![Volta 12X AmPLIfy: 12x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; at 128K context: decode 201 tok/s for one code request, cold read, 106 on prose, 174 to 227 on code from 1K to 256K; prefill 7,375 tok/s on code, a 128K prompt read in 17.8 s, 7,034 at 256K; four code requests together 471 tok/s summed, 450 to 537 from 1K to 128K, prose 256; KV cache: 524K tokens of context per request, eight slots. MEASURED](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
 ### [Volta Max uPLIft](https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4)
 
