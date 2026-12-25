@@ -10,10 +10,8 @@ Your proprietary work product is your proprietary intelligence.
 
 ## The builds
 
-Every build serves DeepSeek-V4.1-Flash on hardware you can own: Volta 12X AmPLIfy runs the 1214 release, the
-others 1017. Each card gives that build's own MEASURED tokens per second for decode, prefill and concurrent
-requests (at 128K tokens of context where the build publishes that row) and its KV cache; its repository gives the
-method, the conditions and the losses beside the wins.
+These run today: clone one, start its script, and it fetches or builds the rest. Each page gives its own MEASURED figures, the method, the
+conditions, and what was not run.
 
 ### [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
@@ -27,17 +25,34 @@ eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and
 
 [![Volta 12X AmPLIfy: 12x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; at 128K context: decode 287 tok/s for one code request, cold read, 155 on prose, 252 to 310 on code from 1K to 256K; prefill 9,715 tok/s on code, a 128K prompt read in 13.5 s, 9,442 at 256K; four code requests together 695 tok/s summed at 128K, prose 393; KV cache: 524K tokens of context per request, eight slots, a follow-up of 1,024 tokens starts in 0.52 s. MEASURED](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
+### [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
+
+DeepSeek-V4.1-Flash-1214 with every routed expert in EXL3 on eight cards, two pipeline stages of four, four slots, chats of up to 524K
+tokens. Release of 2026-12-21, complete since 2026-12-25.
+
+### [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
+
+DeepSeek-V4.1-Flash-1214 on two DGX Sparks: our patches, settings and scripts on top of MiaAI-Lab's recipe and TensorFold.
+
+### [Swift 1.5 on four V100s](https://github.com/ProprietaryLegal/swift-1.5-v100)
+
+UkisAI's 27B model on one board of four cards, with an unmodified engine release: the easiest way to try a V100 board.
+
+## Earlier builds, superseded, kept as a record
+
+They served DeepSeek-V4.1-Flash-1017. Their repositories alone do not make a running server.
+
 ### [Volta Max uPLIft](https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4)
 
 As much of the routed work at NVIDIA's NVFP4 precision as fits on eight cards, every expert on the cards.
 
 [![Volta Max uPLIft: 8x V100-SXM2-32GB; at 128K context: decode 148 tok/s on code, 146 on JSON, 79 on legal text, 77 on prose; prefill 2,727 to 3,145 tok/s, first token after 43.8 s; three requests together 176 tok/s, same tokens as each alone; KV cache: 524K tokens of context per request, two slots, a follow-up resumes in 0.69 s](assets/volta-max-uplift.svg)](https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4)
 
-### [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4)
+### [Volta sPLIt](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017)
 
 The whole 249 GB model resident on eight 2018 cards.
 
-[![Volta sPLIt: 8x V100-SXM2-32GB; at 128K context: decode 183 tok/s on code, 197 on JSON, 111 on legal text, 91 on prose; prefill 2,200 tok/s, first token after 59 s; one request at a time; KV cache: 524K tokens of context per request](assets/volta-split.svg)](https://github.com/ProprietaryLegal/Volta-sPLIt-DeepSeek-V4.1-Flash-1017-8xV100-SXM2-PP2xTP4)
+[![Volta sPLIt: 8x V100-SXM2-32GB; at 128K context: decode 183 tok/s on code, 197 on JSON, 111 on legal text, 91 on prose; prefill 2,200 tok/s, first token after 59 s; one request at a time; KV cache: 524K tokens of context per request](assets/volta-split.svg)](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/tree/volta-split-1017)
 
 ### [Volta Full NVFP4](https://github.com/ProprietaryLegal/Volta-Full-NVFP4-DeepSeek-V4.1-Flash-8xV100)
 
@@ -50,6 +65,7 @@ Every routed expert at exactly NVFP4 precision on eight cards, the less-used one
 Two DGX Sparks serve the model; an x86 machine holds the Engram tables in RAM over RDMA and runs the drafter on two RTX 3090s.
 
 [![DGX sPLIce: 2x DGX Spark, 2x RTX 3090 and one x86 host; at 128K context: decode 62 tok/s on prose for one stream, prefill 2,650 tok/s; four streams 322 tok/s on JSON, 192 on code; KV pool 1.93M tokens, 327,680 tokens of context per request](assets/dgx-splice.svg)](https://github.com/ProprietaryLegal/DGX-sPLIce-DeepSeek-V4.1-Flash-2xDGX-Spark-2xRTX3090-drafter-x86-offload)
+
 ## The research
 
 ### [Volta V100 research](https://proprietarylegal.github.io/volta-v100-research/)
