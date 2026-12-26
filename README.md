@@ -14,7 +14,7 @@ Each of our four V100 builds for DeepSeek and Inkling includes the server, insta
 
 ### [Inkling 2 Small on Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4)
 
-We serve text on twelve 32 GB V100s in three NVLink groups. In three trials on December 26, 2026, the server began answering after 11.56 seconds on average for a new 128,000-token prompt. Adding 877 tokens to an existing chat of that size took 0.279 seconds on average. See the [measurements and hardware settings](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4#measurements).
+We serve text on twelve 32 GB V100s in three NVLink groups. In three trials on December 26, 2026, the server began answering after 11.56 seconds on average for a new 128,000-token prompt. Adding 877 tokens to an existing chat of that size took 0.279 seconds on average. We measured both times before repairing a timing fault that could stop the server. See the [measurements and hardware settings](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4#measurements).
 
 [Model files and download status](https://huggingface.co/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html) · [Install the server](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4/blob/main/RUNNING.md) · [Kernel guide](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4/blob/main/LLM-README.md)
 
