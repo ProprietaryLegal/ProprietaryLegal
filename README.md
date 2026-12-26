@@ -109,6 +109,12 @@ fits, the first launch, tests that catch a wrong answer, kernels for the card, a
 once, one honest bench, and the pages for GitHub and Hugging Face. Every tool has a test that needs no card. Install
 with `./install.sh --both`.
 
+### [PLI Custom Quant](https://github.com/ProprietaryLegal/pli-custom-quant)
+
+When a model and the chats you need will not fit together, this companion to Volta Builder helps you decide which
+weights to keep and which to shrink. Measure the cards, fit the experts or dense matrices, then check the pack
+against the original on fresh text. One skill for Claude Code and Codex, with a complete example on a processor.
+
 ## More
 
 Components, earlier builds and mirrors of upstream work are under
