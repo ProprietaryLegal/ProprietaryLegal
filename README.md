@@ -37,6 +37,18 @@ DeepSeek-V4.1-Flash-1214 on eight cards, two pipeline stages of four, four slots
 
 [![Volta 8X AmPLIfy: 8x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; decode at 128k 245 tok/s, public text, one request, 239 after 1K; prefill at 128k 11,457 tok/s, first token after 11.2 s, 420K: 8,989; follow-up 0.33 s, to the first token, 900 new tokens in a 128K chat; kv · tokens 524K, context per request, four slots. MEASURED](assets/volta-8x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
+### [Volta 4X AmPLIfy](https://github.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4)
+
+DeepSeek-V4.1-Flash-1214 on one board of four cards, with no expert left out and none quantized further: all 15,360 lie in the machine's memory in the model's own 4-bit form, two fifths of them on the cards as well, and the processor computes
+those that a round of writing misses. Three slots, chats of up to 524K tokens. Release of 2026-12-26.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4/main/docs/img/speed-dark.svg">
+  <img alt="Tokens a second of one chat: writing by kind of text, writing and reading by length of the prompt" src="https://raw.githubusercontent.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4/main/docs/img/speed-light.svg" width="880">
+</picture>
+
+[![Volta 4X AmPLIfy: 4x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; decode at 128K 105 tok/s, public text, one request, 115 after 1K; prefill at 128K 6,804 tok/s, first token after 19.3 s, 256K: 6,920; follow-up 0.33 s, to the first token, 20 new tokens in a 128K chat; kv · tokens 524K, context per request, three slots. MEASURED](assets/volta-4x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4)
+
 ### [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
 
 DeepSeek-V4.1-Flash-1214 on two DGX Sparks: our patches, settings and scripts on top of MiaAI-Lab's recipe and TensorFold.
