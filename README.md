@@ -10,8 +10,13 @@ Your proprietary work product is your proprietary intelligence.
 
 ## The builds
 
-These run today: clone one, start its script, and it fetches or builds the rest. Each page gives its own MEASURED figures, the method, the
-conditions, and what was not run. All of them in plain words: [V100 builds](https://proprietarylegal.com/v100-builds.html).
+Each repository includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
+
+### [Inkling 2 Small on Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4)
+
+We serve text on twelve 32 GB V100s in three NVLink groups. In three trials on December 26, 2026, the server began answering after 11.56 seconds on average for a new 128,000-token prompt. Adding 877 tokens to an existing chat of that size took 0.279 seconds on average. See the [measurements and hardware settings](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4#measurements).
+
+[Model files and download status](https://huggingface.co/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html) · [Install the server](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4/blob/main/RUNNING.md) · [Kernel guide](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4/blob/main/LLM-README.md)
 
 ### [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
