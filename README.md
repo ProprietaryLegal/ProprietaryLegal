@@ -4,19 +4,20 @@ Your proprietary work product is your proprietary intelligence.
 
 **Nick Mermiges, Esq.** is a trial lawyer in Columbia, South Carolina, with more than eleven years of civil litigation, trials and appeals, and the founder of Proprietary Legal Intelligence. He runs his own litigation practice on AI every day and helps small and mid-sized civil litigation firms find where their work backs up and fix it. PLI Labs publishes the open research from that work: everything here was built first inside a working trial practice, on hardware he owns.
 
-[Website](https://proprietarylegal.ai) · [Claude workflows](https://proprietarylegal.ai/frontier.html) · [Local models](https://proprietarylegal.ai/local.html) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
+[Website](https://proprietarylegal.ai) · [Claude workflows](https://proprietarylegal.ai/frontier.html) · [Local models](https://proprietarylegal.ai/local.html) · [V100 builds](https://proprietarylegal.com/v100-builds.html) · [Blog](https://proprietarylegal.github.io/volta-v100-research/posts/) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
 
 **In the press:** Tom's Hardware, November 9, 2026, by Shane Downing, on the eight-V100 build: [Lawyer builds private AI server with eight used Nvidia V100 GPUs — up to 215 tokens per second to keep legal files offline, costing about $2,400 per four-GPU board](https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyer-builds-private-ai-server-with-eight-used-nvidia-v100-gpus-up-to-215-tokens-per-second-to-keep-legal-files-offline-costing-about-usd2-400-per-four-gpu-board).
 
 ## The builds
 
 These run today: clone one, start its script, and it fetches or builds the rest. Each page gives its own MEASURED figures, the method, the
-conditions, and what was not run.
+conditions, and what was not run. All of them in plain words: [V100 builds](https://proprietarylegal.com/v100-builds.html).
 
 ### [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
 DeepSeek-V4.1-Flash-1214 with every routed expert in NVFP4 on twelve cards, three pipeline stages of four,
 eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and every copy between cards gone over again.
+[Model files on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4/main/docs/img/speed-1214-change-dark.svg">
@@ -28,7 +29,7 @@ eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and
 ### [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
 DeepSeek-V4.1-Flash-1214 on eight cards, two pipeline stages of four, four slots, chats of up to 524K tokens. A quantization of our own: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us. It picks the same next token as the full model at
-95.2 % of the positions (mean of six kinds of public text). Release of 2026-12-26; the last model files are being uploaded that day. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4).
+95.2 % of the positions (mean of six kinds of public text). Release of 2026-12-26; the last model files are being uploaded that day. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-8x-amplify.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/main/docs/img/speed-dark.svg">
@@ -41,6 +42,7 @@ DeepSeek-V4.1-Flash-1214 on eight cards, two pipeline stages of four, four slots
 
 DeepSeek-V4.1-Flash-1214 on one board of four cards, with no expert left out and none quantized further: all 15,360 lie in the machine's memory in the model's own 4-bit form, two fifths of them on the cards as well, and the processor computes
 those that a round of writing misses. Three slots, chats of up to 524K tokens. Release of 2026-12-26.
+[Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-4x-amplify.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4/main/docs/img/speed-dark.svg">
@@ -93,6 +95,10 @@ The long read and the source research behind the Volta builds: the card's archit
 by build (with the ones that lost), the test method, kernel building for sm_70, and a
 [hardware list with links](https://proprietarylegal.github.io/volta-v100-research/hardware.html) for building your
 own boards. [Repository](https://github.com/ProprietaryLegal/volta-v100-research).
+
+### [Blog](https://proprietarylegal.github.io/volta-v100-research/posts/)
+
+One post a build: the problem that had to be solved, what won, what lost, and the speeds.
 
 ## The skill
 
