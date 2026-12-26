@@ -29,7 +29,7 @@ eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and
 ### [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
 DeepSeek-V4.1-Flash-1214 on eight cards, two pipeline stages of four, four slots, chats of up to 524K tokens. A quantization of our own: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us. It picks the same next token as the full model at
-95.2 % of the positions (mean of six kinds of public text). Release of 2026-12-26; the last model files are being uploaded that day. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-8x-amplify.html)
+95.2 % of the positions (mean of six kinds of public text). Release of 2026-12-26. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-8x-amplify.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/main/docs/img/speed-dark.svg">
