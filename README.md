@@ -61,7 +61,7 @@ those that a round of writing misses. Three slots, chats of up to 524K tokens. R
 
 [![Volta 4X AmPLIfy: 4x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; decode at 128K 105 tok/s, public text, one request, 115 after 1K; prefill at 128K 6,804 tok/s, first token after 19.3 s, 256K: 6,920; follow-up 0.33 s, to the first token, 20 new tokens in a 128K chat; kv · tokens 524K, context per request, three slots. MEASURED](assets/volta-4x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-4X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4xV100-SXM2-TP4)
 
-### [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
+### [Mega Speed Honeypot](https://github.com/ProprietaryLegal/MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
 
 DeepSeek-V4.1-Flash-1214 on two DGX Sparks: our patches, settings and scripts on top of MiaAI-Lab's recipe and TensorFold.
 
