@@ -28,7 +28,7 @@ eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and
 ### [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
 DeepSeek-V4.1-Flash-1214 on eight cards, two pipeline stages of four, four slots, chats of up to 524K tokens. A quantization of our own: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us. It picks the same next token as the full model at
-95.2 % of the positions of public text. Release of 2026-12-26. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4).
+95.2 % of the positions (mean of six kinds of public text). Release of 2026-12-26; the last model files are being uploaded that day. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/main/docs/img/speed-dark.svg">
@@ -86,10 +86,10 @@ own boards. [Repository](https://github.com/ProprietaryLegal/volta-v100-research
 
 ### [PLI Volta Builder](https://github.com/ProprietaryLegal/pli-volta-builder)
 
-An agent skill for Claude Code and Codex that runs the campaign behind these builds on your own cards: intake,
-upstream first, layout arithmetic, a test harness with strict judges, a measured time budget, a gated
-hill-climbing loop that keeps only what passes, kernels, independent review, publishing. Install with
-`./install.sh --both`.
+An agent skill for Claude Code and Codex that puts a large language model on old NVIDIA cards and makes it fast: what
+fits, the first launch, tests that catch a wrong answer, kernels for the card, a staged campaign with many builders at
+once, one honest bench, and the pages for GitHub and Hugging Face. Every tool has a test that needs no card. Install
+with `./install.sh --both`.
 
 ## More
 
