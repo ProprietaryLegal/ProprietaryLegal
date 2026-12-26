@@ -10,7 +10,7 @@ Your proprietary work product is your proprietary intelligence.
 
 ## The builds
 
-Each repository includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
+Each of our four V100 builds for DeepSeek and Inkling includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
 
 ### [Inkling 2 Small on Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-Inkling-2-Small-NVFP4-12xV100-SXM2-PP3xTP4)
 
