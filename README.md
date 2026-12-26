@@ -27,8 +27,15 @@ eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and
 
 ### [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
-DeepSeek-V4.1-Flash-1214 with every routed expert in EXL3 on eight cards, two pipeline stages of four, four slots, chats of up to 524K
-tokens. Release of 2026-12-21, complete since 2026-12-25.
+DeepSeek-V4.1-Flash-1214 on eight cards, two pipeline stages of four, four slots, chats of up to 524K tokens. A quantization of our own: 7,449 of the 15,360 routed experts in the model's own 4-bit form, the others in EXL3 at 2.4 bits, most of them encoded by us. It picks the same next token as the full model at
+95.2 % of the positions of public text. Release of 2026-12-26. [Model card on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/main/docs/img/speed-dark.svg">
+  <img alt="Seconds to the first token by prompt length, and writing speed" src="https://raw.githubusercontent.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4/main/docs/img/speed-light.svg" width="880">
+</picture>
+
+[![Volta 8X AmPLIfy: 8x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; decode at 128k 245 tok/s, public text, one request, 239 after 1K; prefill at 128k 11,457 tok/s, first token after 11.2 s, 420K: 8,989; follow-up 0.33 s, to the first token, 900 new tokens in a 128K chat; kv · tokens 524K, context per request, four slots. MEASURED](assets/volta-8x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
 ### [DGX 2X AmPLIfy](https://github.com/ProprietaryLegal/DGX-2X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
 
