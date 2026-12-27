@@ -10,7 +10,17 @@ Your proprietary work product is your proprietary intelligence.
 
 ## The builds
 
-Each of our five V100 builds for DeepSeek, Inkling and NemoChonk includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries of the DeepSeek and Inkling builds on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
+Each of our six V100 builds for DeepSeek, Inkling, NemoChonk and Qwen4 includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries of the DeepSeek and Inkling builds on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
+
+### [Qwen4-35B-A3B on four 16 GB V100s](https://github.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4)
+
+Qwen4-35B-A3B, a mixture-of-experts model, for four cards of 16 GB, with or without NVLink. Without NVLink the layers are split over the cards: it reads a new prompt at up to 9,750 tokens a second and writes prose, law and code at 186 to 251 in one chat, text only. With NVLink every card works on every layer: it reads at up to 16,700, writes 428 to 541 and takes pictures. We measured on 32 GB cards held to 16 GB and have not run it on real 16 GB cards. The engine is 1CatAI's 1CatRT with changes of ours. One script checks the cards, builds the engine, fetches the model and starts it. Release of 2026-12-27.
+[Install the server](https://github.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4/blob/main/RUNNING.md) · [What we changed](https://github.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4/blob/main/docs/kernels.md) · [Measurements and conditions](https://github.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4#measurements)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4/main/docs/img/reading-dark.svg">
+  <img alt="Tokens a second reading a new prompt, with and without NVLink, for this build and for 1CatRT v2.1.0 on the same four cards" src="https://raw.githubusercontent.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4/main/docs/img/reading-light.svg" width="880">
+</picture>
 
 ### [NemoChonk-Nano 95B V100 Mega Speed Honeypot](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4)
 
