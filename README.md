@@ -12,7 +12,7 @@ Your proprietary work product is your proprietary intelligence.
 
 Each of our five V100 builds for DeepSeek, Inkling and NemoChonk includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries of the DeepSeek and Inkling builds on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
 
-### [V100 Mega Speed Honeypot](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4)
+### [NemoChonk-Nano 95B V100 Mega Speed Honeypot](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4)
 
 NemoChonk-Nano 95B, Mistral's mixture-of-experts model, on one board of four cards in Mistral's own 4-bit weights. It reads a new prompt at up to 15,300 tokens a second, writes 270 to 380 in one chat and 1,550 across 24 chats. The engine is 1CatAI's 1CatRT with 18 kernels of ours. One script checks the cards, builds the engine, fetches the model and starts it. Release of 2026-12-27.
 [Install the server](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4/blob/main/RUNNING.md) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4/blob/main/docs/kernels.md) · [Measurements and conditions](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4#measurements)
