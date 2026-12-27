@@ -46,15 +46,15 @@ We serve text on twelve 32 GB V100s in three NVLink groups. In three trials on D
 ### [Volta 12X AmPLIfy](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
 DeepSeek-V4.1-Flash-1214 with every routed expert in NVFP4 on twelve cards, three pipeline stages of four,
-eight slots, chats of up to 524K tokens. Release of 2026-12-24: every kernel and every copy between cards gone over again.
+eight slots, chats of up to 524K tokens. At 128K on December 27, one chat wrote 329.8 tokens/s for code and 181.9 for prose. The first token arrived in 12.3 seconds. Eight cards ran at a 185 W limit and four at 200 W.
 [Model files on Hugging Face](https://huggingface.co/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4/main/docs/img/speed-1214-change-dark.svg">
-  <img alt="Reading and writing speed of one chat by prompt length, before and after the release of 2026-12-24" src="https://raw.githubusercontent.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4/main/docs/img/speed-1214-change-light.svg" width="880">
+  <img alt="Reading and writing speed of one chat by prompt length, before and after the release of 2026-12-27" src="https://raw.githubusercontent.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4/main/docs/img/speed-1214-change-light.svg" width="880">
 </picture>
 
-[![Volta 12X AmPLIfy: 12x V100-SXM2-32GB running DeepSeek-V4.1-Flash-1214; at 128K context: decode 287 tok/s for one code request, cold read, 155 on prose, 252 to 310 on code from 1K to 256K; prefill 9,715 tok/s on code, a 128K prompt read in 13.5 s, 9,442 at 256K; four code requests together 695 tok/s summed at 128K, prose 393; KV cache: 524K tokens of context per request, eight slots, a follow-up of 1,024 tokens starts in 0.52 s. MEASURED](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
+[![At 128K, three chats wrote 727 tokens/s of code and 423 of prose. Four wrote 594 and 290.](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/Volta-12X-AmPLIfy-DeepSeek-V4.1-Flash-1214-NVFP4-12xV100-SXM2-PP3xTP4)
 
 ### [Volta 8X AmPLIfy](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4)
 
