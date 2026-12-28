@@ -55,18 +55,18 @@ We serve text on twelve 32 GB V100s in three NVLink groups. In three trials on D
 
 ### [V100 Mega Speed Honeypot V-12: DeepSeek V4.1 Flash on twelve cards](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
 
-[![V100 Mega Speed Honeypot V-12, DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 10,652 tokens a second, writes 330 on code in one chat and 727 in three, and begins to answer a next turn after 0.45 seconds](https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/main/docs/img/banner.png)](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
+[![V100 Mega Speed Honeypot V-12, DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 14,577 tokens a second, writes 340 on code in one chat and 752 in three, and begins to answer a next turn after 0.40 seconds](https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/main/docs/img/banner.png)](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
 
 DeepSeek-V4.1-Flash-1214 with every routed expert in NVFP4 on twelve cards, three pipeline stages of four,
-eight slots, chats of up to 524K tokens. At 128K on December 27, one chat wrote 329.8 tokens/s for code and 181.9 for prose. The first token arrived in 12.3 seconds. Eight cards ran at a 185 W limit and four at 200 W.
+eight slots, chats of up to 524K tokens. At 128K on December 28, one chat read its prompt at 14,577 tokens/s and wrote 340.2 for code and 191.4 for prose. The first token arrived in 9.0 seconds. Eight cards ran at a 185 W limit and four at 200 W.
 [Model files on Hugging Face](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/main/docs/img/speed-1214-change-dark.svg">
-  <img alt="Reading and writing speed of one chat by prompt length, before and after the release of 2026-12-27" src="https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/main/docs/img/speed-1214-change-light.svg" width="880">
+  <img alt="Reading and writing speed of one chat by prompt length, before and after the release of 2026-12-28" src="https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/main/docs/img/speed-1214-change-light.svg" width="880">
 </picture>
 
-[![At 128K, three chats wrote 727 tokens/s of code and 423 of prose. Four wrote 594 and 290.](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
+[![At 128K, three chats wrote 752 tokens/s of code and 437 of prose. Four wrote 602 and 297.](assets/volta-12x-amplify.svg)](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
 
 ### [V100 Mega Speed Honeypot V-8: DeepSeek V4.1 Flash on eight cards](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
 
