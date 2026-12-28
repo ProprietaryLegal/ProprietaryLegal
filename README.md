@@ -10,7 +10,17 @@ Your proprietary work product is your proprietary intelligence.
 
 ## The builds
 
-Each of our six V100 builds for DeepSeek, Inkling, NemoChonk and Qwen4 includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries of the DeepSeek and Inkling builds on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
+Each of our seven V100 builds for DeepSeek, Inkling, Muse Glimmer, NemoChonk and Qwen4 includes the server, installation instructions, measured speeds, test conditions and limits. Read the summaries of the DeepSeek and Inkling builds on our website at [V100 builds](https://proprietarylegal.com/v100-builds.html).
+
+### [Muse Glimmer 1.5 30B V100 Mega Speed Honeypot](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB)
+
+Meta's Muse Glimmer 1.5 30B in Meta's own 4-bit weights on one, two, four or eight V100s of 32 GB. One card is enough: it writes one chat at 106 tokens a second, two cards at 196, four at 329. Four cards write 16 chats together at 1,270 tokens a second, eight at 1,990. Four read a new prompt at up to 4,880 tokens a second; eight read one together at up to 7,960. Text, pictures and tool calls. The engine is 1CatAI's 1CatRT with changes of ours. One script checks the cards, builds the engine, fetches the model and starts it. Release of 2026-12-28.
+[Install the server](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB/blob/main/RUNNING.md) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB/blob/main/docs/kernels.md) · [Measurements and conditions](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB#measurements)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB/main/docs/img/reading-dark.svg">
+  <img alt="Tokens a second reading a new prompt on one, two, four and eight cards" src="https://raw.githubusercontent.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB/main/docs/img/reading-light.svg" width="880">
+</picture>
 
 ### [Qwen4-35B-A3B on four 16 GB V100s](https://github.com/ProprietaryLegal/V100-4x16GB-Qwen4-35B-A3B-NVFP4)
 
