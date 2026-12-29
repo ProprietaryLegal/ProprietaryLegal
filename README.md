@@ -4,7 +4,9 @@
 
 Your proprietary work product is your proprietary intelligence.
 
-**Nick Mermiges, Esq.** is a trial lawyer in Columbia, South Carolina, with more than eleven years of civil litigation, trials and appeals, and the founder of Proprietary Legal Intelligence. He runs his own litigation practice on AI every day and helps small and mid-sized civil litigation firms find practical, productivity enhancing AI solutions, piece by piece, that are tailored to the practice and its professionals. PLI Labs publishes the open research from that work: everything here was built first inside a working trial practice, on hardware he owns.
+**Nick Mermiges, Esq.** is a trial lawyer in Columbia, South Carolina, with more than eleven years of civil litigation, trials and appeals, and the founder of Proprietary Legal Intelligence. He runs his own litigation practice on AI every day and helps small and mid-sized civil litigation firms find practical, productivity enhancing AI solutions, piece by piece, that are tailored to the practice and its professionals. Most of that consulting is about putting frontier LLMs to work in law firms.
+
+**PLI Labs** is his side project: building local hardware, running local models on it and optimizing their speed and performance. It overlaps with the consulting, because a local model is one specific solution that works for some firms. It began as a hobby and has become a niche expertise. Everything here was built on hardware he owns.
 
 [Website](https://proprietarylegal.ai) · [Claude workflows](https://proprietarylegal.ai/frontier.html) · [Local models](https://proprietarylegal.ai/local.html) · [V100 builds](https://proprietarylegal.com/v100-builds.html) · [Blog](https://proprietarylegal.github.io/volta-v100-research/posts/) · [PLI Labs](https://proprietarylegal.ai/labs.html) · [Research](https://proprietarylegal.ai/research/index.html) · [Hugging Face](https://huggingface.co/ProprietaryLegal) · [Contact](https://proprietarylegal.ai/contact.html)
 
