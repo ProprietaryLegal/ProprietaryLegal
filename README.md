@@ -10,17 +10,24 @@ Your proprietary work product is your proprietary intelligence.
 
 **In the press:** Tom's Hardware, November 9, 2026, by Shane Downing, on the eight-V100 build: [Lawyer builds private AI server with eight used Nvidia V100 GPUs — up to 215 tokens per second to keep legal files offline, costing about $2,400 per four-GPU board](https://www.tomshardware.com/tech-industry/artificial-intelligence/lawyer-builds-private-ai-server-with-eight-used-nvidia-v100-gpus-up-to-215-tokens-per-second-to-keep-legal-files-offline-costing-about-usd2-400-per-four-gpu-board).
 
+## The engine
+
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot engine: one engine for all our models. DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, after an 8K prompt it writes 446 on code, and it begins to answer the next turn after 0.35 seconds" src="assets/engine.png" width="100%"></a>
+
+**[V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)** is our own serving engine for Tesla V100 cards, written in Rust and CUDA: one program for all our models. DeepSeek V4.1 Flash runs on it on twelve cards, Muse Glimmer 1.5 on one, two or four. The other models follow one by one.<br>
+[Run it](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
+
 ## The Megaspeed Honeypots
 
-These servers run large models on hardware anyone can buy used, and on two DGX Sparks. The number is the number of cards: V-4 runs on four Tesla V100s, V-12 on twelve. The DeepSeek servers for V100s are built on 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM), those for Mistral, Muse Glimmer and Qwen4 on its [1CatRT](https://github.com/1CatAI/1CatRT). Each repository has the code, the scripts that install it, and every speed with the conditions it was measured under. Texts, lengths and settings differ, so the figures are not a ranking.
+These servers run large models on hardware anyone can buy used, and on two DGX Sparks. The number is the number of cards: V-4 runs on four Tesla V100s, V-12 on twelve. DeepSeek on twelve cards runs on our own engine. The packages below for DeepSeek on eight and four cards use 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM); those for Mistral, Muse Glimmer and Qwen4 use its [1CatRT](https://github.com/1CatAI/1CatRT). Each repository has the code, the scripts that install it, and every speed with the conditions it was measured under. Texts, lengths and settings differ, so the figures are not a ranking.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4"><img alt="V100 Megaspeed Honeypot V-12: DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 14,577 tokens a second, writes 340 on code and begins to answer the next turn after 0.40 seconds" src="assets/deepseek-v12.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4"><img alt="V100 Megaspeed Honeypot V-12: DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, writes 360 on code and begins to answer the next turn after 0.35 seconds" src="assets/deepseek-v12.png" width="100%"></a>
 <br><b><a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4">V100 Megaspeed Honeypot V-12</a></b><br>
-DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the memory of twelve cards. Eight chats at once, each of up to 524K tokens.<br>
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/blob/main/RUNNING.md">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#speed">Measurements</a> · <a href="https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4">Model files</a> · <a href="https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html">How we built it</a>
+DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the memory of twelve cards, eight chats at once. It runs on our own engine.<br>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#run-it">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#speed">Measurements</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine">The engine</a> · <a href="https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html">How we built the first version</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4"><img alt="V100 Megaspeed Honeypot V-8: DeepSeek V4.1 Flash on eight V100s: at 128K it reads 11,457 tokens a second, writes 319 on code and begins to answer the next turn after 0.33 seconds" src="assets/deepseek-v8.png" width="100%"></a>
