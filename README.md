@@ -27,7 +27,7 @@ The Megaspeed Honeypots are servers for large models on hardware anyone can buy 
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4"><img alt="V100 Megaspeed Honeypot V-12: DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, writes 360 on code in one chat and 916 in three, and begins to answer the next turn after 0.35 seconds" src="assets/deepseek-v12-wide.png" width="100%"></a>
 
-DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the memory of twelve cards, eight chats at once.<br>
+DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the memory of twelve cards, eight chats at once. On public tests it solves 98.2% of HumanEval, 97.0% of MATH-500 and 96% of GSM8K.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#speed) · [How we built the first version](https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html)
 
 ### [V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
@@ -46,7 +46,7 @@ One program for all our models, with no Python while it serves. Qwen4 and Mistra
 
 ## More Megaspeed Honeypots
 
-DeepSeek on eight and four cards runs on 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) with our kernels and changes; Mistral, Qwen4 and the Muse package for up to eight cards run on its [1CatRT](https://github.com/1CatAI/1CatRT), and the two DGX Sparks on [TensorFold](https://github.com/ashhart/TensorFold). Inkling runs on an earlier engine of ours.
+DeepSeek on eight and four cards runs on 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1CatRT/tree/release/v1.6) with our kernels and changes; Mistral, Qwen4 and the Muse package for up to eight cards run on its successor [1CatRT](https://github.com/1CatAI/1CatRT), and the two DGX Sparks on [TensorFold](https://github.com/ashhart/TensorFold). Inkling runs on an earlier engine of ours.
 
 ### [V100 Megaspeed Honeypot V-8: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
 
