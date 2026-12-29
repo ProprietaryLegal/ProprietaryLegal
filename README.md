@@ -1,4 +1,4 @@
-<a href="#on-our-own-engine"><img alt="PLI Labs. Big models on old cards. The Megaspeed Honeypots are here." src="assets/top.png" width="100%"></a>
+<a href="#user-content-on-our-own-engine"><img alt="PLI Labs. Big models on old cards. The Megaspeed Honeypots are here." src="assets/top.png" width="100%"></a>
 
 # PLI Labs — Proprietary Legal Intelligence
 
@@ -12,10 +12,10 @@ Your proprietary work product is your proprietary intelligence.
 
 **On this page**
 
-- **[On our own engine](#on-our-own-engine):** [DeepSeek on twelve V100s](#v100-megaspeed-honeypot-v-12-deepseek-v41-flash) · [Muse Glimmer on one, two or four](#v100-megaspeed-honeypot-v-1-to-v-4-muse-glimmer-15) · [the engine itself](#v100-megaspeed-honeypot-engine)
-- **[More Megaspeed Honeypots](#more-megaspeed-honeypots):** [DeepSeek on eight V100s](#v100-megaspeed-honeypot-v-8-deepseek-v41-flash) · [on four](#v100-megaspeed-honeypot-v-4-deepseek-v41-flash) · [on two DGX Sparks](#dgx-megaspeed-honeypot-deepseek-v41-flash) · [Mistral 5 Nano on four V100s](#v100-megaspeed-honeypot-v-4-mistral-5-nano) · [Qwen4 on four of 16 GB](#v100-megaspeed-honeypot-v-4-qwen4-35b) · [Inkling 2 Small on twelve](#v100-megaspeed-honeypot-v-12-inkling-2-small) · [Muse Glimmer on one to eight](#v100-megaspeed-honeypot-v-1-to-v-8-muse-glimmer-15)
-- **[Research and tools](#research-and-tools):** [Volta V100 research](#volta-v100-research) · [Blog](#blog) · [PLI Volta Builder](#pli-volta-builder) · [PLI Custom Quant](#pli-custom-quant) · [V100 memory clock](#v100-memory-clock) · [Swift 1.5 on four V100s](#swift-15-on-four-v100s)
-- **[Earlier builds](#earlier-builds)** · **[More](#more)**
+- **[On our own engine](#user-content-on-our-own-engine):** [DeepSeek on twelve V100s](#user-content-v100-megaspeed-honeypot-v-12-deepseek-v41-flash) · [Muse Glimmer on one, two or four](#user-content-v100-megaspeed-honeypot-v-1-to-v-4-muse-glimmer-15) · [the engine itself](#user-content-v100-megaspeed-honeypot-engine)
+- **[More Megaspeed Honeypots](#user-content-more-megaspeed-honeypots):** [DeepSeek on eight V100s](#user-content-v100-megaspeed-honeypot-v-8-deepseek-v41-flash) · [on four](#user-content-v100-megaspeed-honeypot-v-4-deepseek-v41-flash) · [on two DGX Sparks](#user-content-dgx-megaspeed-honeypot-deepseek-v41-flash) · [Mistral 5 Nano on four V100s](#user-content-v100-megaspeed-honeypot-v-4-mistral-5-nano) · [Qwen4 on four of 16 GB](#user-content-v100-megaspeed-honeypot-v-4-qwen4-35b) · [Inkling 2 Small on twelve](#user-content-v100-megaspeed-honeypot-v-12-inkling-2-small) · [Muse Glimmer on one to eight](#user-content-v100-megaspeed-honeypot-v-1-to-v-8-muse-glimmer-15)
+- **[Research and tools](#user-content-research-and-tools):** [Volta V100 research](#user-content-volta-v100-research) · [Blog](#user-content-blog) · [PLI Volta Builder](#user-content-pli-volta-builder) · [PLI Custom Quant](#user-content-pli-custom-quant) · [V100 memory clock](#user-content-v100-memory-clock) · [Swift 1.5 on four V100s](#user-content-swift-15-on-four-v100s)
+- **[Earlier builds](#user-content-earlier-builds)** · **[More](#user-content-more)**
 
 ## On our own engine
 
