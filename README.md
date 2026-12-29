@@ -23,7 +23,7 @@ DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4/blob/main/RUNNING.md">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#speed">Measurements</a> · <a href="https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4">Model files</a> · <a href="https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html">How we built it</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4"><img alt="V100 Megaspeed Honeypot V-8: DeepSeek V4.1 Flash on eight V100s: at 128K it reads 11,457 tokens a second, writes 240 on average and begins to answer the next turn after 0.33 seconds" src="assets/deepseek-v8.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4"><img alt="V100 Megaspeed Honeypot V-8: DeepSeek V4.1 Flash on eight V100s: at 128K it reads 11,457 tokens a second, writes 319 on code and begins to answer the next turn after 0.33 seconds" src="assets/deepseek-v8.png" width="100%"></a>
 <br><b><a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4">V100 Megaspeed Honeypot V-8</a></b><br>
 DeepSeek V4.1 Flash on eight cards, in a quantization of our own: 7,449 experts as DeepSeek made them, 7,911 in EXL3 at 2.4 bits on average.<br>
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4/blob/main/RUNNING.md">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4#speed">Measurements</a> · <a href="https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4">Model files</a> · <a href="https://proprietarylegal.github.io/volta-v100-research/posts/volta-8x-amplify.html">How we built it</a>
@@ -45,23 +45,23 @@ DeepSeek V4.1 Flash on two DGX Sparks: our patches, settings and scripts on top 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4"><img alt="V100 Megaspeed Honeypot V-4: Mistral 5 Nano (NemoChonk 95B) on four V100s: it reads a 15K prompt at 15,271 tokens a second, writes 321 on average and begins to answer the next turn after 0.13 seconds" src="assets/nemochonk-v4.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4"><img alt="V100 Megaspeed Honeypot V-4: Mistral 5 Nano (NemoChonk 95B) on four V100s: it reads a 15K prompt at 15,271 tokens a second, writes 324 on code and begins to answer the next turn after 0.13 seconds" src="assets/nemochonk-v4.png" width="100%"></a>
 <br><b><a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4">V100 Megaspeed Honeypot V-4</a></b><br>
-Mistral 5 Nano (NemoChonk 95B) in Mistral's own 4-bit weights on one board of four. Together, 24 chats write 1,552 tokens a second.<br>
+Mistral 5 Nano (NemoChonk 95B) in Mistral's own 4-bit weights on one board of four. Together, 24 chats write code at 1,583 tokens a second.<br>
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4/blob/main/RUNNING.md">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4#measurements">Measurements</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4/blob/main/docs/kernels.md">What we changed</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB"><img alt="V100 Megaspeed Honeypot V-1 to V-8: Muse Glimmer 1.5 30B: eight cards read a 30K prompt at 7,956 tokens a second and begin to answer the next turn after 0.27 seconds; four cards write 329 on average" src="assets/muse-v1-v8.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB"><img alt="V100 Megaspeed Honeypot V-1 to V-8: Muse Glimmer 1.5 30B: eight cards read a 30K prompt at 7,956 tokens a second and begin to answer the next turn after 0.27 seconds; four cards write 380 on code" src="assets/muse-v1-v8.png" width="100%"></a>
 <br><b><a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB">V100 Megaspeed Honeypot V-1 to V-8</a></b><br>
-Muse Glimmer 1.5 30B in Meta's own 4-bit weights on one, two, four or eight cards. One card writes 106 tokens a second.<br>
+Muse Glimmer 1.5 30B in Meta's own 4-bit weights on one, two, four or eight cards. One card writes code at 116 tokens a second.<br>
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB/blob/main/RUNNING.md">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB#measurements">Measurements</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-8-Muse-Glimmer-1.5-30B-NVFP4-1-to-8x32GB/blob/main/docs/kernels.md">What we changed</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s of 16 GB: with NVLink it reads a 115K prompt at 16,660 tokens a second, writes 480 on average over prose, law and code and begins to answer the next turn after 0.15 seconds" src="assets/qwen4-v4.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s of 16 GB: with NVLink it reads a 115K prompt at 16,660 tokens a second, writes 541 on code and begins to answer the next turn after 0.15 seconds" src="assets/qwen4-v4.png" width="100%"></a>
 <br><b><a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB">V100 Megaspeed Honeypot V-4</a></b><br>
-Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes 219. Measured on 32 GB cards held to 16 GB, not yet on real 16 GB cards.<br>
+Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes code at 251. Measured on 32 GB cards held to 16 GB, not yet on real 16 GB cards.<br>
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/RUNNING.md">Install</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#measurements">Measurements</a> · <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/docs/kernels.md">What we changed</a>
 </td>
 <td width="50%" valign="top">
