@@ -49,7 +49,7 @@ Muse Glimmer 1.5 30B on one, two or four cards: text, pictures, tools and struct
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot engine: one engine for all our models. One chat, writing code: DeepSeek V4.1 Flash at 446 tokens a second on twelve V100s and at 214 on eight with memory, Muse Glimmer 1.5 at 399 on four and at 123 on one" src="assets/engine-wide.png" width="100%"></a>
 
 One program in Rust serves them all, without Python. New in version 4.1: DeepSeek on eight cards with every expert at 4 bits, our own weights for Muse, and pictures for DeepSeek on twelve cards when you ask for them. DeepSeek on four cards, Qwen4 and Mistral 5 Nano answer on it as well; we are still working on their speed.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Version 4.1](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/releases/tag/v4.1) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Version 4.1.1](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/releases/tag/v4.1.1) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
 
 ## More Megaspeed Honeypots
 
