@@ -21,7 +21,7 @@ Your proprietary work product is your proprietary intelligence.
 
 ## On our own engine
 
-The Megaspeed Honeypots are servers for large models on hardware anyone can buy used. The number is the number of cards: V-4 runs on four Tesla V100s, V-12 on twelve. DeepSeek on twelve cards and Muse Glimmer on one, two or four run on the [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine), our own, written in Rust and CUDA. Each repository has the code, the scripts that install it, and every speed with the conditions it was measured under. Texts, lengths and settings differ, so the figures are not a ranking.
+The Megaspeed Honeypots are servers for large models on hardware anyone can buy used. The number is the number of cards: V-4 runs on four Tesla V100s, V-12 on twelve. DeepSeek on four, eight or twelve cards and Muse Glimmer on one, two or four run on the [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine), our own, written in Rust and CUDA. We measured twelve-card DeepSeek and Muse on this engine on December 29, before version 4. Each repository has the code, the scripts that install it, and the conditions of each test. Texts, lengths and settings differ, so the figures are not a ranking.
 
 ### [V100 Megaspeed Honeypot V-12: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
 
@@ -41,12 +41,12 @@ Muse Glimmer 1.5 30B in Meta's own 4-bit weights on one, two or four cards: text
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot engine: one engine for all our models. DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, after an 8K prompt it writes 446 on code, and it begins to answer the next turn after 0.35 seconds" src="assets/engine-wide.png" width="100%"></a>
 
-Version 3 runs DeepSeek and Muse. It uses no Python while it serves. Qwen4 and Mistral 5 Nano answer on it too. We are still working on their speed.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
+Version 4 takes text only for DeepSeek. We tested it on four, eight and twelve cards. Work continues on four and eight cards with the routed experts in host memory. The server runs without Python. Qwen4 and Mistral 5 Nano answer on it too. We are still working on their speed.<br>
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Version 4](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/commit/9cdbe89b6404a3c82061090f5bd7124bf577c502) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
 
 ## More Megaspeed Honeypots
 
-DeepSeek on eight and four cards runs on 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1CatRT/tree/release/v1.6) with our kernels and changes; Mistral and Qwen4 run on its successor [1CatRT](https://github.com/1CatAI/1CatRT), and the two DGX Sparks on [TensorFold](https://github.com/ashhart/TensorFold). Inkling runs on an earlier engine of ours.
+The separate DeepSeek packages for eight and four cards run on 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1CatRT/tree/release/v1.6) with our kernels and changes; Mistral and Qwen4 run on its successor [1CatRT](https://github.com/1CatAI/1CatRT), and the two DGX Sparks on [TensorFold](https://github.com/ashhart/TensorFold). Inkling runs on an earlier engine of ours.
 
 ### [V100 Megaspeed Honeypot V-4: Qwen4 35B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB)
 
