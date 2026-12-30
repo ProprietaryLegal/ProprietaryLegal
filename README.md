@@ -80,7 +80,7 @@ Mistral 5 Nano (NemoChonk 95B) in Mistral's own 4-bit weights on one board of fo
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s of 16 GB: with NVLink it reads a 115K prompt at 16,660 tokens a second, writes 541 on code and begins to answer the next turn after 0.15 seconds" src="assets/qwen4-v4-wide.png" width="100%"></a>
 
-Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes code at 251. Measured on 32 GB cards held to 16 GB, not yet on real 16 GB cards.<br>
+Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes code at 251. Measured on 32 GB cards held to 16 GB. A user has run it on four real 16 GB cards.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#measurements) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/docs/kernels.md)
 
 ### [V100 Megaspeed Honeypot V-12: Inkling 2 Small](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4)
