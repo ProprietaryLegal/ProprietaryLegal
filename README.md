@@ -21,7 +21,7 @@ Your proprietary work product is your proprietary intelligence.
 
 ## On our own engine
 
-The Megaspeed Honeypots are servers for large models on hardware anyone can buy used. The number is the number of cards: V-4 runs on four Tesla V100s, V-12 on twelve. DeepSeek on four, eight or twelve cards and Muse Glimmer on one, two or four run on the [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine), our own, written in Rust and CUDA. We measured twelve-card DeepSeek and Muse on this engine on December 29, before version 4, and eight-card DeepSeek with every expert at 4 bits on December 30 with version 4.1. Each repository has the code, the scripts that install it, and the conditions of each test. Texts, lengths and settings differ, so the figures are not a ranking.
+The Megaspeed Honeypots are servers for large models on hardware anyone can buy used. The number is the number of cards: V-4 runs on four Tesla V100s, V-12 on twelve. DeepSeek on eight or twelve cards and Muse Glimmer on one, two or four run on the [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine), our own, written in Rust and CUDA. Each repository has the code, the scripts that install it, and the conditions of each test. Texts, lengths and settings differ, so the figures are not a ranking.
 
 ### [V100 Megaspeed Honeypot V-12: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4)
 
@@ -39,17 +39,17 @@ DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form on eigh
 
 ### [V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
 
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5 30B on one, two or four V100s: four cards read a 30K prompt at 4,600 tokens a second, write 403 on code and begin to answer the next turn after 0.27 seconds" src="assets/muse-v1-v4-wide.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5 30B on one, two or four V100s: four cards read a 30K prompt at 4,612 tokens a second, write 399 on code and begin to answer the next turn after 0.26 seconds" src="assets/muse-v1-v4-wide.png" width="100%"></a>
 
-Muse Glimmer 1.5 30B in Meta's own 4-bit weights on one, two or four cards: text, pictures, tools and structured output, with Meta's own drafter.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [1CatRT package](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB)
+Muse Glimmer 1.5 30B on one, two or four cards: text, pictures, tools and structured output. We rounded Meta's 16-bit original to 4 bits ourselves; word by word it stays 37% closer to the original than Meta's own 4-bit release.<br>
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Our weights](https://huggingface.co/ProprietaryLegal/Muse-Glimmer-1.5-30B-Megaspeed-Honeypot-NVFP4) · [1CatRT package](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB)
 
 ### [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
 
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot engine: one engine for all our models. DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, after an 8K prompt it writes 446 on code, and it begins to answer the next turn after 0.35 seconds" src="assets/engine-wide.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot engine: one engine for all our models. One chat, writing code: DeepSeek V4.1 Flash at 446 tokens a second on twelve V100s and at 214 on eight with memory, Muse Glimmer 1.5 at 399 on four and at 123 on one" src="assets/engine-wide.png" width="100%"></a>
 
-Version 4.1 runs DeepSeek on four, eight and twelve cards, with some of the experts in the computer's memory where the cards cannot hold them all, and on twelve cards it reads pictures too when you ask for it. The server runs without Python. Qwen4 and Mistral 5 Nano answer on it as well; we are still working on their speed.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Version 4.1](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/tree/v4.1) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
+One program in Rust serves them all, without Python. New in version 4.1: DeepSeek on eight cards with every expert at 4 bits, our own weights for Muse, and pictures for DeepSeek on twelve cards when you ask for them. DeepSeek on four cards, Qwen4 and Mistral 5 Nano answer on it as well; we are still working on their speed.<br>
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Version 4.1](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/releases/tag/v4.1) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
 
 ## More Megaspeed Honeypots
 
@@ -60,7 +60,7 @@ The V-8 and V-4 packages for DeepSeek run on 1CatAI's [1Cat-vLLM](https://github
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s of 16 GB: with NVLink it reads a 115K prompt at 16,660 tokens a second, writes 541 on code and begins to answer the next turn after 0.15 seconds" src="assets/qwen4-v4-wide.png" width="100%"></a>
 
 Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes code at 251. Measured on 32 GB cards held to 16 GB. A user has run it on four real 16 GB cards.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#measurements) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/docs/kernels.md)
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#measurements) · [Our weights](https://huggingface.co/ProprietaryLegal/Qwen4-35B-A3B-Megaspeed-Honeypot-NVFP4) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/docs/kernels.md)
 
 ### [V100 Megaspeed Honeypot V-8: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
 
