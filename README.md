@@ -15,7 +15,7 @@ Your proprietary work product is your proprietary intelligence.
 **On this page**
 
 - **[On our own engine](#user-content-on-our-own-engine):** [DeepSeek on twelve V100s](#user-content-v100-megaspeed-honeypot-v-12-deepseek-v41-flash) · [Muse Glimmer on one, two or four](#user-content-v100-megaspeed-honeypot-v-1-to-v-4-muse-glimmer-15) · [the engine itself](#user-content-v100-megaspeed-honeypot-engine)
-- **[More Megaspeed Honeypots](#user-content-more-megaspeed-honeypots):** [DeepSeek on eight V100s](#user-content-v100-megaspeed-honeypot-v-8-deepseek-v41-flash) · [on four](#user-content-v100-megaspeed-honeypot-v-4-deepseek-v41-flash) · [on two DGX Sparks](#user-content-dgx-megaspeed-honeypot-deepseek-v41-flash) · [Mistral 5 Nano on four V100s](#user-content-v100-megaspeed-honeypot-v-4-mistral-5-nano) · [Qwen4 on four of 16 GB](#user-content-v100-megaspeed-honeypot-v-4-qwen4-35b) · [Inkling 2 Small on twelve](#user-content-v100-megaspeed-honeypot-v-12-inkling-2-small)
+- **[More Megaspeed Honeypots](#user-content-more-megaspeed-honeypots):** [Qwen4 on four of 16 GB](#user-content-v100-megaspeed-honeypot-v-4-qwen4-35b) · [DeepSeek on eight V100s](#user-content-v100-megaspeed-honeypot-v-8-deepseek-v41-flash) · [on four](#user-content-v100-megaspeed-honeypot-v-4-deepseek-v41-flash) · [Mistral 5 Nano on four V100s](#user-content-v100-megaspeed-honeypot-v-4-mistral-5-nano) · [DeepSeek on two DGX Sparks](#user-content-dgx-megaspeed-honeypot-deepseek-v41-flash) · [Inkling 2 Small on twelve](#user-content-v100-megaspeed-honeypot-v-12-inkling-2-small)
 - **[Research and tools](#user-content-research-and-tools):** [Volta V100 research](#user-content-volta-v100-research) · [Blog](#user-content-blog) · [PLI Volta Builder](#user-content-pli-volta-builder) · [PLI Custom Quant](#user-content-pli-custom-quant) · [V100 memory clock](#user-content-v100-memory-clock) · [Swift 1.5 on four V100s](#user-content-swift-15-on-four-v100s)
 - **[Earlier builds](#user-content-earlier-builds)** · **[More](#user-content-more)**
 
@@ -27,26 +27,33 @@ The Megaspeed Honeypots are servers for large models on hardware anyone can buy 
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4"><img alt="V100 Megaspeed Honeypot V-12: DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, writes 360 on code in one chat and 916 in three, and begins to answer the next turn after 0.35 seconds" src="assets/deepseek-v12-wide.png" width="100%"></a>
 
-DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the memory of twelve cards, eight chats at once. On public tests it solves 98.2% of HumanEval, 97.0% of MATH-500 and 96% of GSM8K.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#speed) · [How we built the first version](https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html)
+DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the memory of twelve cards, eight chats at once. On public tests it solves 98.2% of HumanEval, 97.0% of MATH-500 and 96.2% of GSM8K.<br>
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4#speed) · [Converted weights for the 1Cat-vLLM package](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-DeepSeek-V4.1-Flash-1214-NVFP4-12x32GB-PP3xTP4) · [How we built the first version](https://proprietarylegal.github.io/volta-v100-research/posts/volta-12x-amplify.html)
 
 ### [V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5 30B on one, two or four V100s: four cards read a 30K prompt at 4,600 tokens a second, write 403 on code and begin to answer the next turn after 0.27 seconds" src="assets/muse-v1-v4-wide.png" width="100%"></a>
 
 Muse Glimmer 1.5 30B in Meta's own 4-bit weights on one, two or four cards: text, pictures, tools and structured output, with Meta's own drafter.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast)
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [1CatRT package](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB)
 
 ### [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot engine: one engine for all our models. DeepSeek V4.1 Flash on twelve V100s: at 128K it reads 15,239 tokens a second, after an 8K prompt it writes 446 on code, and it begins to answer the next turn after 0.35 seconds" src="assets/engine-wide.png" width="100%"></a>
 
-One program for all our models, with no Python while it serves. Qwen4 and Mistral 5 Nano already answer right on it and are still being made faster; the other builds follow one by one.<br>
+Version 3 runs DeepSeek and Muse. It uses no Python while it serves. Qwen4 and Mistral 5 Nano answer on it too. We are still working on their speed.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [How it is built](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine/blob/main/docs/DESIGN.md)
 
 ## More Megaspeed Honeypots
 
 DeepSeek on eight and four cards runs on 1CatAI's [1Cat-vLLM](https://github.com/1CatAI/1CatRT/tree/release/v1.6) with our kernels and changes; Mistral and Qwen4 run on its successor [1CatRT](https://github.com/1CatAI/1CatRT), and the two DGX Sparks on [TensorFold](https://github.com/ashhart/TensorFold). Inkling runs on an earlier engine of ours.
+
+### [V100 Megaspeed Honeypot V-4: Qwen4 35B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB)
+
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s of 16 GB: with NVLink it reads a 115K prompt at 16,660 tokens a second, writes 541 on code and begins to answer the next turn after 0.15 seconds" src="assets/qwen4-v4-wide.png" width="100%"></a>
+
+Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes code at 251. Measured on 32 GB cards held to 16 GB. A user has run it on four real 16 GB cards.<br>
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#measurements) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/docs/kernels.md)
 
 ### [V100 Megaspeed Honeypot V-8: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-DeepSeek-V4.1-Flash-1214-EXL3-8x32GB-PP2xTP4)
 
@@ -62,13 +69,6 @@ DeepSeek V4.1 Flash on eight cards, in a quantization of our own: 7,449 experts 
 DeepSeek V4.1 Flash on one board of four. The computer's memory holds every expert in DeepSeek's own 4-bit form; the cards hold two fifths of them as well.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4#speed) · [Model files](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-4x32GB-TP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/volta-4x-amplify.html)
 
-### [DGX Megaspeed Honeypot: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
-
-<a href="https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2"><img alt="DGX Megaspeed Honeypot: DeepSeek V4.1 Flash on two DGX Sparks: it reads a 128K prompt at 5,561 tokens a second, writes 98 on code in one chat and 179.5 in eight" src="assets/deepseek-dgx-wide.png" width="100%"></a>
-
-DeepSeek V4.1 Flash on two DGX Sparks: our patches, settings and scripts on top of MiaAI-Lab's recipe and TensorFold.<br>
-[Install](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2#building-and-running) · [Measurements](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2#speed) · [Model files](https://huggingface.co/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
-
 ### [V100 Megaspeed Honeypot V-4: Mistral 5 Nano](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4)
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4"><img alt="V100 Megaspeed Honeypot V-4: Mistral 5 Nano (NemoChonk 95B) on four V100s: it reads a 15K prompt at 15,271 tokens a second, writes 324 on code in one chat and 1,583 in 24, and begins to answer the next turn after 0.13 seconds" src="assets/nemochonk-v4-wide.png" width="100%"></a>
@@ -76,18 +76,18 @@ DeepSeek V4.1 Flash on two DGX Sparks: our patches, settings and scripts on top 
 Mistral 5 Nano (NemoChonk 95B) in Mistral's own 4-bit weights on one board of four.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4#measurements) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-NemoChonk-Nano-95B-A7B-MXFP4-4x32GB-TP4/blob/main/docs/kernels.md)
 
-### [V100 Megaspeed Honeypot V-4: Qwen4 35B](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB)
+### [DGX Megaspeed Honeypot: DeepSeek V4.1 Flash](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
 
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s of 16 GB: with NVLink it reads a 115K prompt at 16,660 tokens a second, writes 541 on code and begins to answer the next turn after 0.15 seconds" src="assets/qwen4-v4-wide.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2"><img alt="DGX Megaspeed Honeypot: DeepSeek V4.1 Flash on two DGX Sparks: it reads a 128K prompt at 5,561 tokens a second, writes 98 on code in one chat and 179.5 in eight" src="assets/deepseek-dgx-wide.png" width="100%"></a>
 
-Qwen4 35B for four cards of 16 GB. The speeds shown are with NVLink; without it the server reads up to 9,746 tokens a second and writes code at 251. Measured on 32 GB cards held to 16 GB. A user has run it on four real 16 GB cards.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#measurements) · [What we changed](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB/blob/main/docs/kernels.md)
+DeepSeek V4.1 Flash on two DGX Sparks with our patches to MiaAI-Lab's recipe and TensorFold. SparkModelBench measured 98.4 tokens a second writing code. The eight-chat figure includes reading and waiting.<br>
+[Install](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2#building-and-running) · [Measurements](https://github.com/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2#speed) · [Model files](https://huggingface.co/ProprietaryLegal/DGX-MegaSpeed-Honeypot-DeepSeek-V4.1-Flash-1214-EXL3-2xDGX-Spark-TP2)
 
 ### [V100 Megaspeed Honeypot V-12: Inkling 2 Small](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4)
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4"><img alt="V100 Megaspeed Honeypot V-12: Inkling 2 Small on twelve V100s: at 128K it reads 11,070 tokens a second, writes 383 on code in one chat and 788 in four, and begins to answer the next turn after 0.28 seconds" src="assets/inkling-v12-wide.png" width="100%"></a>
 
-Inkling 2 Small on twelve cards. The engine, the kernels and the text server are our own. Speeds measured before we repaired a fault that could stop the server.<br>
+Inkling 2 Small on twelve cards. The engine, kernels and text server are our own. We measured reading and one chat on December 26, before we repaired a fault that could stop the server. On December 29, after both repairs to the drafter, four chats at 127,642 tokens wrote code at 788.5 tokens a second together.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4/blob/main/RUNNING.md) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4#measurements) · [Model files](https://huggingface.co/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-12-Inkling-2-Small-NVFP4-12x32GB-PP3xTP4) · [How we built it](https://proprietarylegal.github.io/volta-v100-research/posts/inkling-2-small.html)
 
 ## Research and tools
@@ -132,18 +132,18 @@ Raises the memory clock of a V100 in steps and tests each one. One of our twelve
 <a href="https://github.com/ProprietaryLegal/swift-1.5-v100"><img alt="Swift 1.5 on four V100s: the easy first build" src="assets/swift.png" width="100%"></a>
 
 UkisAI's 27B model with an unmodified engine release: the easiest way to try a V100 board.<br>
-[Repository](https://github.com/ProprietaryLegal/swift-1.5-v100)
+[Repository](https://github.com/ProprietaryLegal/swift-1.5-v100) · [Model card](https://huggingface.co/ProprietaryLegal/swift-1.5-27b-v100-serving)
 
 ## Earlier builds
 
-They served DeepSeek-V4.1-Flash-1017 and are superseded. Their repositories alone do not make a running server.
+The four builds below served DeepSeek-V4.1-Flash-1017. Their repositories alone do not make a running server. We also keep the [July DeepSeek V4 Flash recipe](https://github.com/ProprietaryLegal/deepseek-v4-flash-v100) for llama.cpp.
 
 <details>
 <summary><b>Show them</b></summary>
 
-### [Volta Max uPLIft](https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4)
+### [Volta Max uPLIft](https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4/tree/7ccbffd782da9239582e56ce165b01593d6fe71e)
 
-<a href="https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4"><img alt="Volta Max uPLIft: superseded by V-8" src="assets/max-uplift.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/Volta-Max-uPLIft-FP4-DeepSeek-V4.1-Flash-1017-NVFP4-8xV100-SXM2-PP2xTP4/tree/7ccbffd782da9239582e56ce165b01593d6fe71e"><img alt="Volta Max uPLIft: superseded by V-8" src="assets/max-uplift.png" width="100%"></a>
 
 As much of the routed work at NVIDIA's NVFP4 precision as fits on eight cards, every expert on the cards.
 
