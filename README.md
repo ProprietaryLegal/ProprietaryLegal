@@ -37,12 +37,12 @@ DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form in the 
 DeepSeek V4.1 Flash with all 15,360 experts in DeepSeek's own 4-bit form on eight cards. The computer's memory holds them all, and the cards keep the 11,185 that are asked for most. It solves 98.2% of HumanEval.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-FP-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-8x32GB-PP2xTP4#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-8-FP-DeepSeek-V4.1-Flash-1214-NVFP4-RAM-8x32GB-PP2xTP4#speed)
 
-### [V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
+### [V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB)
 
-<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine"><img alt="V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5 30B on one, two or four V100s: four cards read a 30K prompt at 4,612 tokens a second, write 399 on code and begin to answer the next turn after 0.26 seconds" src="assets/muse-v1-v4-wide.png" width="100%"></a>
+<a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB"><img alt="V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5 30B on one, two or four V100s: four cards read a 30K prompt at 4,612 tokens a second, write 399 on code and begin to answer the next turn after 0.26 seconds" src="assets/muse-v1-v4-wide.png" width="100%"></a>
 
 Muse Glimmer 1.5 30B on one, two or four cards: text, pictures, tools and structured output. We rounded Meta's 16-bit original to 4 bits ourselves; word by word it stays 37% closer to the original than Meta's own 4-bit release.<br>
-[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine#how-fast) · [Our weights](https://huggingface.co/ProprietaryLegal/Muse-Glimmer-1.5-30B-Megaspeed-Honeypot-NVFP4) · [1CatRT package](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB)
+[Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB#speed) · [Our weights](https://huggingface.co/ProprietaryLegal/Muse-Glimmer-1.5-30B-Megaspeed-Honeypot-NVFP4) · [In 16 and 8 bits](https://huggingface.co/ProprietaryLegal/Muse-Glimmer-1.5-30B-Megaspeed-Honeypot-BF16-INT8)
 
 ### [V100 Megaspeed Honeypot engine](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-Engine)
 
