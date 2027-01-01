@@ -15,7 +15,7 @@ Your proprietary work product is your proprietary intelligence.
 **On this page**
 
 - **[Then and now](#user-content-then-and-now)**
-- **[On our own engine](#user-content-on-our-own-engine):** [DeepSeek on twelve V100s](#user-content-v100-megaspeed-honeypot-v-12-deepseek-v41-flash) · [DeepSeek on eight V100s and memory](#user-content-v100-megaspeed-honeypot-v-8-fp-deepseek-v41-flash) · [Qwen4 on four of 16 GB](#user-content-v100-megaspeed-honeypot-v-4-qwen4-35b) · [Muse Glimmer on one, two or four](#user-content-v100-megaspeed-honeypot-v-1-to-v-4-muse-glimmer-15) · [the engine itself](#user-content-v100-megaspeed-honeypot-engine)
+- **[On our own engine](#user-content-on-our-own-engine):** [DeepSeek on twelve V100s](#user-content-v100-megaspeed-honeypot-v-12-deepseek-v41-flash) · [DeepSeek on eight V100s and memory](#user-content-v100-megaspeed-honeypot-v-8-fp-deepseek-v41-flash) · [Qwen4 on four of 16 GB, or on one](#user-content-v100-megaspeed-honeypot-v-4-qwen4-35b) · [Muse Glimmer on one, two or four](#user-content-v100-megaspeed-honeypot-v-1-to-v-4-muse-glimmer-15) · [the engine itself](#user-content-v100-megaspeed-honeypot-engine)
 - **[More Megaspeed Honeypots](#user-content-more-megaspeed-honeypots):** [DeepSeek on eight V100s](#user-content-v100-megaspeed-honeypot-v-8-deepseek-v41-flash) · [on four](#user-content-v100-megaspeed-honeypot-v-4-deepseek-v41-flash) · [Mistral 5 Nano on four V100s](#user-content-v100-megaspeed-honeypot-v-4-mistral-5-nano) · [DeepSeek on two DGX Sparks](#user-content-dgx-megaspeed-honeypot-deepseek-v41-flash) · [Inkling 2 Small on twelve](#user-content-v100-megaspeed-honeypot-v-12-inkling-2-small)
 - **[Research and tools](#user-content-research-and-tools):** [Volta V100 research](#user-content-volta-v100-research) · [Blog](#user-content-blog) · [PLI Volta Builder](#user-content-pli-volta-builder) · [PLI Custom Quant](#user-content-pli-custom-quant) · [V100 memory clock](#user-content-v100-memory-clock) · [Swift 1.5 on four V100s](#user-content-swift-15-on-four-v100s)
 - **[Earlier builds](#user-content-earlier-builds)** · **[More](#user-content-more)**
@@ -51,7 +51,7 @@ Every expert in DeepSeek's own 4 bits on eight cards, with the help of the compu
 
 <a href="https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB"><img alt="V100 Megaspeed Honeypot V-4: Qwen4 35B on four V100s with 16 GB used of each: it reads a 120K prompt at 19,389 tokens a second, writes 663 on code in one chat and 1,227 in four, and begins to answer the next turn after 0.09 seconds" src="assets/qwen4-v4-wide.png" width="100%"></a>
 
-Text, pictures and tools on four cards with NVLink. Measured on 32 GB cards held to 16 GB.<br>
+Text, pictures and tools on four cards with NVLink. Measured on 32 GB cards held to 16 GB. Text and tools also on one card with 32 GB, where it reads a 120K prompt at 6,536 tokens a second and writes code at 288.<br>
 [Install](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#run-it) · [Measurements](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-4-Qwen4-35B-A3B-NVFP4-4x16GB#speed) · [Our weights](https://huggingface.co/ProprietaryLegal/Qwen4-35B-A3B-Megaspeed-Honeypot-NVFP4)
 
 ### [V100 Megaspeed Honeypot V-1 to V-4: Muse Glimmer 1.5](https://github.com/ProprietaryLegal/V100-MegaSpeed-Honeypot-V-1-to-V-4-Muse-Glimmer-1.5-30B-NVFP4-1-to-4x32GB)
